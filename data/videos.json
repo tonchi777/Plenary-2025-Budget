@@ -1,0 +1,39 @@
+{
+ "days": [
+  {"day": 1, "date": "2025-09-23", "label": "September 23, 2025", "parts": [
+    {"id": "ceOXRK_FN6o", "title": "Day 1-1", "dur": 27575},
+    {"id": "INJomHckq1Y", "title": "Day 1-2", "dur": 21087}]},
+  {"day": 2, "date": "2025-09-24", "label": "September 24, 2025", "parts": [
+    {"id": "SagJRa5gG5E", "title": "Day 2-1", "dur": 32408},
+    {"id": "HqgtsNFGEh8", "title": "Day 2-2", "dur": 29059}]},
+  {"day": 3, "date": "2025-09-25", "label": "September 25, 2025", "parts": [
+    {"id": "zmbsarIFiXs", "title": "Day 3-1", "dur": 29237},
+    {"id": "wGNxVmu7HJM", "title": "Day 3-2", "dur": 22271}]},
+  {"day": 4, "date": "2025-09-26", "label": "September 26, 2025", "parts": [
+    {"id": "9Q8zQd9qayM", "title": "Day 4-1", "dur": 22515}]},
+  {"day": 5, "date": "2025-09-29", "label": "September 29, 2025", "parts": [
+    {"id": "q8Js4lBycx0", "title": "Day 5-1", "dur": 33790},
+    {"id": "bFDxqQFqsgo", "title": "Day 5-2", "dur": 22820},
+    {"id": "k24LC5Qo3YI", "title": "Day 5-3", "dur": 7015}]},
+  {"day": 6, "date": "2025-09-30", "label": "September 30, 2025", "parts": [
+    {"id": "6DmiKO0JNLU", "title": "Day 6-1", "dur": 31491},
+    {"id": "QLT9PCfu1uQ", "title": "Day 6-2", "dur": 23749}]},
+  {"day": 7, "date": "2025-10-01", "label": "October 1, 2025", "parts": [
+    {"id": "eAJN0nRkvyU", "title": "Day 7-1", "dur": 35229},
+    {"id": "l6LWQUBwcIs", "title": "Day 7-2", "dur": 28647}]},
+  {"day": 8, "date": "2025-10-02", "label": "October 2, 2025", "parts": [
+    {"id": "n-FefpvxNHY", "title": "Day 8-1", "dur": 29200},
+    {"id": "Kao6p3d78vA", "title": "Day 8-2", "dur": 21669}]},
+  {"day": 9, "date": "2025-10-06", "label": "October 6, 2025", "parts": [
+    {"id": "lsEhrQJocAI", "title": "Day 9-1", "dur": 11960}]},
+  {"day": 10, "date": "2025-10-07", "label": "October 7, 2025", "parts": [
+    {"id": "OIy0FDtNI0E", "title": "Day 10-1", "dur": 7910}]},
+  {"day": 11, "date": "2025-10-08", "label": "October 8, 2025", "parts": [
+    {"id": "1KUL9vLENfg", "title": "Day 11-1", "dur": 14610}]},
+  {"day": 12, "date": "2025-10-10", "label": "October 10, 2025", "parts": [
+    {"id": "mWogoZYgvbM", "title": "Day 12-1", "dur": 16995}]}
+ ],
+ "channel": "House of Representatives",
+ "channel_url": "https://www.youtube.com/@HouseofRepresentativesPH",
+ "journal": "Journal No. 15, 20th Congress, 1st Regular Session"
+}

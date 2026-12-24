@@ -1,0 +1,45 @@
+<script>
+(function(){
+  var notes=document.getElementById('notes'), trans=document.getElementById('transcript');
+  var tabs=[].slice.call(document.querySelectorAll('.tabs a'));
+  var notesY=0, fromNotes=false;
+  function route(){
+    var h=decodeURIComponent(location.hash.slice(1));
+    var showT = h==='transcript' || /^t-[a-z]\d{6}$/.test(h);
+    if(showT && trans.hidden){ notesY=window.scrollY; }
+    notes.hidden=showT; trans.hidden=!showT;
+    tabs.forEach(function(a){ a.setAttribute('aria-current', String((a.dataset.view==='transcript')===showT)); });
+    var el = h && h!=='notes' && h!=='transcript' ? document.getElementById(h) : null;
+    if(el){ el.scrollIntoView(); }
+    else if(showT){ trans.scrollIntoView(); }
+    else if(h==='notes' || h===''){ window.scrollTo(0, notesY); }
+  }
+  window.addEventListener('hashchange', route);
+  document.querySelector('.back').addEventListener('click', function(){
+    if(fromNotes){ fromNotes=false; history.back(); } else { location.hash='notes'; }
+  });
+  [].forEach.call(notes.querySelectorAll('a.tc'), function(a){
+    a.addEventListener('click', function(){ fromNotes=true; });
+  });
+  var input=document.getElementById('q'), count=document.getElementById('count');
+  var segs=[].slice.call(trans.querySelectorAll('.seg'));
+  segs.forEach(function(s){ var t=s.querySelector('.txt'); t.dataset.raw=t.innerHTML; });
+  function esc(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
+  function run(){
+    var q=input.value.trim(), n=0, re=q ? new RegExp('('+esc(q)+')','gi') : null;
+    segs.forEach(function(s){
+      var t=s.querySelector('.txt');
+      if(!re){ t.innerHTML=t.dataset.raw; s.hidden=false; return; }
+      var hit=t.textContent.toLowerCase().indexOf(q.toLowerCase())>-1;
+      s.hidden=!hit;
+      if(hit){ n++; t.innerHTML=t.dataset.raw.replace(/>([^<]+)</g,function(m,x){ return '>'+x.replace(re,'<mark>$1</mark>')+'<'; }); }
+    });
+    count.textContent = re ? n+' of '+segs.length+' segments' : segs.length+' segments';
+  }
+  input.addEventListener('input',run);
+  run();
+  route();
+})();
+</script>
+</body>
+</html>
