@@ -54,6 +54,8 @@ cd ../LagingPasulong && python3 tools/build_sitemap.py && npm run build
   ~1,600 substitutions in the captions; numerals are never touched. Each corrected token is
   marked on the page (dotted, hover shows the ASR original). Glossary: `data/glossary.json`.
 - Wizper still mishears names (it wrote "Tino"), so the glossary pass applies on top of it.
+- Windows are capped at 20 minutes after the recognition (merged at gaps ≤60 s: 44 chips → 39
+  clips). An interpellation that runs past the cap continues in the (corrected) YouTube captions.
 
 ## Known limits
 

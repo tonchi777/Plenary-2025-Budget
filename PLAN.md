@@ -37,3 +37,27 @@ Honesty gates:
 - Numbers (entries, days, chip counts, segments) computed from data in the generator.
 - Every timecode is a real caption cue; unlocated entries show `—`, never a guess.
 - Transcript labelled ASR; Journal narrative is the authoritative text and cited to the Journal.
+
+## Addendum (24 Dec 2026) — Wizper pass, glossary and descriptive links
+
+Done after the first build, when the transcripts were found to be lossy:
+
+- **Wizper**: the 44 timecoded interventions (merged into 39 clips, cap 20 min, gaps ≤60 s) were
+  re-transcribed with fal Wizper (Whisper large-v3, `language=tl`, `chunk_level=segment`,
+  `version=3`): 13.3 h audio, ≈US$4.8, 2 workers (~9 min per clip; YouTube 403s on 4+). Output
+  `data/wizper/<clip>.json`; the audio itself stays in `experiments/wizper-audio/` (git-ignored).
+  Pilot evidence: one 5-min window had 202 YouTube-caption words vs 382 Wizper words; clauses
+  were missing from the captions.
+- **Glossary**: `data/glossary.json` (153 entries: agencies, programmes, laws, budget and
+  parliamentary terms, Members/officers) from the Journal narratives + budget record repos;
+  public page `/plenary/glossary.html` with the applied-rules counts table.
+- **Corrections**: `data/corrections.json`, 36 context-anchored rules (name only after a
+  title/honorific; known agency/programme splits), `tools/apply_corrections.py`; 1,615 caption
+  + 173 Wizper substitutions (1,788; numerals never touched). Corrected spans marked on the page
+  (dotted, hover = ASR original); raw ASR text retained.
+- **Generator**: Wizper chunks replace the caption text inside the windows (tagged "Whisper"),
+  captions elsewhere; blocks sorted by `(part letter, t)`.
+- **Descriptive links**: `data/subjects.json` gives each of the 57 entries its agency/fund
+  (e.g. "DepEd — 2023 Performance-Based Bonus"); used in hub list, day TOC, headings, chips.
+- **Rebuild**: `tools/run_pipeline.sh` (Wizper → corrections → pages → sitemap/build).
+

@@ -93,7 +93,6 @@ def download(clip, audio_dir):
     out = audio_dir / f"{clip['clip']}.webm"
     if out.exists() and out.stat().st_size > 50_000:
         return out
-    part = out.with_suffix(out.suffix + ".part")
     url = f"https://www.youtube.com/watch?v={clip['part_id']}"
     # NB: --no-warnings makes yt-dlp's ffmpeg call die with "ffmpeg exited with code 8";
     # keep only --no-progress and discard the progress noise ourselves.
