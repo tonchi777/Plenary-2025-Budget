@@ -1,0 +1,259 @@
+{
+ "version": 1,
+ "note": "Deterministic ASR corrections. Every rule is anchored on context (a title/honorific before a name, an obvious split or misspelling of an agency/programme/term). Replacement is a regex substitution, applied case-insensitively unless the rule says otherwise. Original ASR text is kept in data/captions; the corrected copy is derived. No rule touches numerals.",
+ "rules": [
+  {
+   "id": "tinio-title",
+   "term": "tinio",
+   "pattern": "\\b(honorable|hon\\.?|representative|rep\\.?|congressman|congresswoman)\\s+(?:antonio\\s+)?(?:l\\.\\s*)?(?:tinho|tino|eltinho)\\b",
+   "replace": "\\1 Tinio",
+   "examples": [
+    "honorable tino",
+    "representative tinho",
+    "rep. tino"
+   ]
+  },
+  {
+   "id": "tinio-antonio",
+   "term": "tinio",
+   "pattern": "\\bAntonio\\s+(?:L\\.?\\s*)?(?:Tinho|Tino)\\b",
+   "replace": "Antonio L. Tinio",
+   "flags": "ci"
+  },
+  {
+   "id": "tinio-after-elago",
+   "term": "tinio",
+   "pattern": "\\b(Elago|Co)\\s+(?:Tinho|Tino)\\b",
+   "replace": "\\1 Tinio",
+   "flags": "ci"
+  },
+  {
+   "id": "tinio-and",
+   "term": "tinio",
+   "pattern": "\\b(Tinho|Tino)(\\s+(?:and|,)\\s+(?:Elago|Lagdameo|Suansing|Co)\\b)",
+   "replace": "Tinio\\2",
+   "flags": "ci"
+  },
+  {
+   "id": "elago-title",
+   "term": "elago",
+   "pattern": "\\b(honorable|hon\\.?|representative|rep\\.?)\\s+(?:sarah\\s+jane\\s+)?(?:ilago|alago|lago)\\b",
+   "replace": "\\1 Elago",
+   "examples": [
+    "honorable ilago",
+    "representative alago"
+   ]
+  },
+  {
+   "id": "elago-name",
+   "term": "elago",
+   "pattern": "\\bSarah\\s+Jane\\s+(?:Ilago|Alago|Elago)\\b",
+   "replace": "Sarah Jane Elago",
+   "flags": "ci"
+  },
+  {
+   "id": "co-renee",
+   "term": "co-renee",
+   "pattern": "\\bRene\\s+Luis\\s*co\\b|\\bRenee\\s+Louise\\s+Co\\b|\\bRene\\s+Luisco\\b",
+   "replace": "Rene Luis Co",
+   "flags": "ci"
+  },
+  {
+   "id": "romualdez",
+   "term": "romualdez-fm",
+   "pattern": "\\b(?:romaldes|romalde|rmaldes|ramaldes|romales|romaldo)\\b",
+   "replace": "Romualdez",
+   "flags": "ci"
+  },
+  {
+   "id": "gonzales",
+   "term": "gonzales-cs",
+   "pattern": "\\b(honorable|hon\\.?|representative|rep\\.?)\\s+Gonzalez\\b",
+   "replace": "\\1 Gonzales",
+   "flags": "i"
+  },
+  {
+   "id": "erice",
+   "term": "erice",
+   "pattern": "\\b(?:erise|elrise)\\b",
+   "replace": "Erice",
+   "flags": "ci"
+  },
+  {
+   "id": "erice-title",
+   "term": "erice",
+   "pattern": "\\b(honorable|hon\\.?|representative|rep\\.?|minority\\s+leader)\\s+Eric\\b",
+   "replace": "\\1 Erice",
+   "flags": "i"
+  },
+  {
+   "id": "biron",
+   "term": "biron",
+   "pattern": "\\b(honorable|hon\\.?|representative|rep\\.?|deputy\\s+speaker)\\s+Bilon\\b",
+   "replace": "\\1 Biron",
+   "flags": "i"
+  },
+  {
+   "id": "de-jesus",
+   "term": "de-jesus",
+   "pattern": "\\bDe\\s+Hesus\\b",
+   "replace": "De Jesus",
+   "flags": "i"
+  },
+  {
+   "id": "salceda",
+   "term": "salceda",
+   "pattern": "\\bSalseda\\b",
+   "replace": "Salceda",
+   "flags": "i"
+  },
+  {
+   "id": "yamsuan",
+   "term": "yamsuan",
+   "pattern": "\\bYam\\s+Suan\\b",
+   "replace": "Yamsuan",
+   "flags": "i"
+  },
+  {
+   "id": "nazal-title",
+   "term": "nazal",
+   "pattern": "\\b(honorable|hon\\.?|representative|rep\\.?)\\s+Naal\\b",
+   "replace": "\\1 Nazal",
+   "flags": "i"
+  },
+  {
+   "id": "suansing-title",
+   "term": "suansing-ma",
+   "pattern": "\\b(honorable|hon\\.?|representative|rep\\.?)\\s+(?:mikaela\\s+angela\\s+)?(?:swansing|soo\\s+ansing|suansing)\\b",
+   "replace": "\\1 Suansing",
+   "flags": "i"
+  },
+  {
+   "id": "philhealth",
+   "term": "philhealth",
+   "pattern": "\\bPhil\\s+Health\\b",
+   "replace": "PhilHealth",
+   "flags": "i"
+  },
+  {
+   "id": "deped",
+   "term": "deped",
+   "pattern": "\\bDep\\s+Ed\\b",
+   "replace": "DepEd",
+   "flags": "i"
+  },
+  {
+   "id": "dpwh",
+   "term": "dpwh",
+   "pattern": "\\bDPW\\b",
+   "replace": "DPWH"
+  },
+  {
+   "id": "denr",
+   "term": "denr",
+   "pattern": "\\bDNR\\b",
+   "replace": "DENR"
+  },
+  {
+   "id": "dilg",
+   "term": "dilg",
+   "pattern": "\\bDLG\\b",
+   "replace": "DILG"
+  },
+  {
+   "id": "barmm",
+   "term": "barrmm",
+   "pattern": "\\bBarm\\b",
+   "replace": "BARMM",
+   "flags": "i"
+  },
+  {
+   "id": "tesda",
+   "term": "tesda",
+   "pattern": "\\bTesla\\b",
+   "replace": "TESDA"
+  },
+  {
+   "id": "comelec",
+   "term": "comelec",
+   "pattern": "\\b(?:Comilelec|Comelc|Comelec)\\b",
+   "replace": "COMELEC"
+  },
+  {
+   "id": "pagcor",
+   "term": "pagcor",
+   "pattern": "\\bPAG\\s+core\\b|\\bPAG\\s+cor\\b",
+   "replace": "PAGCOR",
+   "flags": "i"
+  },
+  {
+   "id": "saro-plural",
+   "term": "saro",
+   "pattern": "\\bSAROS\\b",
+   "replace": "SAROs"
+  },
+  {
+   "id": "interpellate",
+   "term": "interpellation",
+   "pattern": "\\binter(?:polat|pelat)",
+   "replace": "interpellat",
+   "flags": "i"
+  },
+  {
+   "id": "interpellation",
+   "term": "interpellation",
+   "pattern": "\\binter(?:polation|pelation)",
+   "replace": "interpellation",
+   "flags": "i"
+  },
+  {
+   "id": "interpellator",
+   "term": "interpellation",
+   "pattern": "\\binter(?:polator|pelator)",
+   "replace": "interpellator",
+   "flags": "i"
+  },
+  {
+   "id": "barangay",
+   "term": "barangay",
+   "pattern": "\\b(barangai|barangi)\\b",
+   "replace": "barangay",
+   "flags": "i"
+  },
+  {
+   "id": "katarungang-barangay",
+   "term": "barangay",
+   "pattern": "\\bKatarong\\s+Barangai\\b",
+   "replace": "Katarungang Barangay",
+   "flags": "i"
+  },
+  {
+   "id": "botika",
+   "term": "barangay",
+   "pattern": "\\bBoutika\\s+Nang\\s+Barangai\\b",
+   "replace": "Botika ng Barangay",
+   "flags": "i"
+  },
+  {
+   "id": "four-ps",
+   "term": "4ps",
+   "pattern": "\\bfour\\s+piece\\b",
+   "replace": "4Ps",
+   "flags": "i"
+  },
+  {
+   "id": "four-ps-2",
+   "term": "4ps",
+   "pattern": "\\bfour\\s+ps\\b",
+   "replace": "4Ps",
+   "flags": "i"
+  },
+  {
+   "id": "viva-voce",
+   "term": "viva-voce",
+   "pattern": "\\bviva\\s+voice\\b",
+   "replace": "viva voce",
+   "flags": "i"
+  }
+ ]
+}

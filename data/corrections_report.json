@@ -1,0 +1,424 @@
+{
+ "generated": "run of tools/apply_corrections.py",
+ "captions": {
+  "totals": {
+   "romualdez": 108,
+   "tinio-after-elago": 6,
+   "elago-title": 28,
+   "salceda": 3,
+   "tinio-and": 1,
+   "interpellate": 365,
+   "dilg": 45,
+   "erice": 13,
+   "tinio-title": 66,
+   "four-ps": 47,
+   "deped": 11,
+   "barmm": 47,
+   "dpwh": 352,
+   "co-renee": 22,
+   "philhealth": 192,
+   "tinio-antonio": 2,
+   "denr": 167,
+   "de-jesus": 11,
+   "elago-name": 21,
+   "gonzales": 2,
+   "comelec": 71,
+   "pagcor": 2,
+   "saro-plural": 8,
+   "tesda": 5,
+   "barangay": 20
+  },
+  "total_substitutions": 1615,
+  "files": {
+   "1KUL9vLENfg.json": {
+    "romualdez": 24,
+    "tinio-after-elago": 6,
+    "elago-title": 3,
+    "salceda": 1,
+    "tinio-and": 1,
+    "interpellate": 8,
+    "dilg": 1,
+    "erice": 1,
+    "tinio-title": 15,
+    "four-ps": 2,
+    "deped": 1,
+    "barmm": 1,
+    "dpwh": 32,
+    "co-renee": 1,
+    "philhealth": 1
+   },
+   "6DmiKO0JNLU.json": {
+    "romualdez": 40,
+    "co-renee": 2,
+    "interpellate": 17,
+    "dpwh": 10,
+    "tinio-title": 3,
+    "elago-title": 1,
+    "tinio-antonio": 1,
+    "denr": 154,
+    "de-jesus": 2,
+    "elago-name": 1,
+    "gonzales": 1
+   },
+   "9Q8zQd9qayM.json": {
+    "co-renee": 4,
+    "interpellate": 15,
+    "dpwh": 6,
+    "denr": 3,
+    "de-jesus": 2,
+    "four-ps": 1,
+    "elago-name": 1,
+    "barmm": 3
+   },
+   "HqgtsNFGEh8.json": {
+    "erice": 1,
+    "interpellate": 21,
+    "dilg": 1,
+    "denr": 1,
+    "elago-name": 2,
+    "barmm": 16,
+    "four-ps": 2,
+    "co-renee": 4,
+    "de-jesus": 1,
+    "dpwh": 14,
+    "elago-title": 3,
+    "comelec": 60,
+    "tinio-title": 2,
+    "deped": 1
+   },
+   "INJomHckq1Y.json": {
+    "dpwh": 36,
+    "tinio-title": 5,
+    "four-ps": 3,
+    "erice": 4,
+    "philhealth": 30,
+    "barmm": 3,
+    "interpellate": 4,
+    "pagcor": 2,
+    "dilg": 1,
+    "saro-plural": 1,
+    "deped": 2,
+    "elago-title": 3
+   },
+   "Kao6p3d78vA.json": {
+    "interpellate": 12,
+    "philhealth": 59,
+    "dpwh": 26,
+    "barmm": 4,
+    "dilg": 2,
+    "four-ps": 4,
+    "saro-plural": 2,
+    "tinio-title": 2
+   },
+   "OIy0FDtNI0E.json": {
+    "deped": 1,
+    "elago-name": 1,
+    "dpwh": 11,
+    "philhealth": 1,
+    "elago-title": 1,
+    "interpellate": 1
+   },
+   "QLT9PCfu1uQ.json": {
+    "interpellate": 14,
+    "de-jesus": 1,
+    "deped": 1,
+    "dpwh": 1,
+    "tinio-title": 3,
+    "co-renee": 4,
+    "tesda": 3,
+    "elago-name": 2,
+    "four-ps": 24,
+    "denr": 2,
+    "barmm": 3
+   },
+   "SagJRa5gG5E.json": {
+    "romualdez": 21,
+    "interpellate": 72,
+    "dpwh": 7,
+    "barangay": 4,
+    "tinio-title": 2,
+    "deped": 1,
+    "elago-name": 1,
+    "denr": 1,
+    "dilg": 1
+   },
+   "bFDxqQFqsgo.json": {
+    "interpellate": 12,
+    "philhealth": 95,
+    "saro-plural": 5,
+    "dpwh": 6,
+    "tinio-title": 1,
+    "elago-name": 2,
+    "co-renee": 2,
+    "deped": 1,
+    "elago-title": 1
+   },
+   "ceOXRK_FN6o.json": {
+    "romualdez": 4,
+    "barangay": 13,
+    "tesda": 1,
+    "barmm": 1,
+    "elago-name": 1,
+    "dpwh": 32,
+    "philhealth": 3,
+    "interpellate": 24,
+    "tinio-title": 2,
+    "denr": 1,
+    "deped": 2
+   },
+   "eAJN0nRkvyU.json": {
+    "romualdez": 6,
+    "tinio-title": 10,
+    "dpwh": 35,
+    "co-renee": 1,
+    "interpellate": 25,
+    "elago-name": 1,
+    "de-jesus": 4,
+    "dilg": 1,
+    "elago-title": 1
+   },
+   "k24LC5Qo3YI.json": {
+    "dpwh": 75,
+    "interpellate": 8,
+    "denr": 1,
+    "tinio-antonio": 1,
+    "tinio-title": 1,
+    "elago-title": 1,
+    "erice": 1
+   },
+   "l6LWQUBwcIs.json": {
+    "interpellate": 49,
+    "denr": 1,
+    "elago-name": 3,
+    "elago-title": 3,
+    "tinio-title": 1,
+    "dpwh": 1,
+    "tesda": 1
+   },
+   "lsEhrQJocAI.json": {
+    "dilg": 1,
+    "romualdez": 1,
+    "erice": 1,
+    "dpwh": 10
+   },
+   "mWogoZYgvbM.json": {
+    "romualdez": 1,
+    "barangay": 3,
+    "deped": 1,
+    "dpwh": 6,
+    "four-ps": 2,
+    "tinio-title": 4,
+    "philhealth": 1,
+    "elago-title": 2
+   },
+   "n-FefpvxNHY.json": {
+    "romualdez": 9,
+    "dpwh": 5,
+    "dilg": 34,
+    "philhealth": 1,
+    "interpellate": 14,
+    "co-renee": 2,
+    "tinio-title": 1,
+    "elago-name": 1,
+    "four-ps": 1,
+    "comelec": 8,
+    "erice": 1
+   },
+   "q8Js4lBycx0.json": {
+    "erice": 2,
+    "tinio-title": 3,
+    "dpwh": 15,
+    "interpellate": 32,
+    "elago-name": 4,
+    "dilg": 2,
+    "denr": 1,
+    "co-renee": 1,
+    "barmm": 2,
+    "de-jesus": 1
+   },
+   "wGNxVmu7HJM.json": {
+    "interpellate": 27,
+    "dpwh": 10,
+    "tinio-title": 6,
+    "philhealth": 1,
+    "four-ps": 5,
+    "elago-title": 1,
+    "barmm": 4
+   },
+   "zmbsarIFiXs.json": {
+    "salceda": 2,
+    "elago-title": 8,
+    "romualdez": 2,
+    "gonzales": 1,
+    "tinio-title": 5,
+    "dpwh": 14,
+    "erice": 2,
+    "denr": 2,
+    "interpellate": 10,
+    "dilg": 1,
+    "co-renee": 1,
+    "four-ps": 3,
+    "barmm": 10,
+    "comelec": 3,
+    "elago-name": 1
+   }
+  }
+ },
+ "wizper": {
+  "totals": {
+   "tinio-title": 77,
+   "interpellate": 83,
+   "tinio-antonio": 3,
+   "comelec": 4,
+   "barmm": 3,
+   "co-renee": 1,
+   "elago-name": 2
+  },
+  "total_substitutions": 173,
+  "files": {
+   "d01a-17499-18707.json": {
+    "tinio-title": 2,
+    "interpellate": 2
+   },
+   "d01b-15905-17113.json": {
+    "tinio-title": 3,
+    "interpellate": 1
+   },
+   "d02a-10011-11219.json": {
+    "tinio-title": 4,
+    "interpellate": 6
+   },
+   "d02a-1549-2757.json": {
+    "interpellate": 1
+   },
+   "d02a-30505-31713.json": {
+    "tinio-title": 2,
+    "interpellate": 3
+   },
+   "d02b-19411-20619.json": {
+    "tinio-title": 1,
+    "tinio-antonio": 1,
+    "comelec": 4
+   },
+   "d02b-23577-24785.json": {
+    "interpellate": 6
+   },
+   "d02b-8732-9940.json": {
+    "tinio-title": 2,
+    "interpellate": 2
+   },
+   "d03a-15698-16906.json": {},
+   "d03a-18651-19859.json": {
+    "tinio-title": 2,
+    "interpellate": 1
+   },
+   "d03a-2477-3685.json": {
+    "tinio-title": 3,
+    "interpellate": 1
+   },
+   "d03a-9049-10257.json": {
+    "tinio-title": 2,
+    "interpellate": 1
+   },
+   "d03b-15484-16692.json": {
+    "tinio-title": 1,
+    "interpellate": 3
+   },
+   "d03b-1773-2981.json": {},
+   "d03b-6495-7703.json": {
+    "tinio-title": 2,
+    "interpellate": 5
+   },
+   "d03b-8568-9776.json": {
+    "interpellate": 3,
+    "tinio-title": 1
+   },
+   "d04a-11580-12788.json": {
+    "tinio-title": 2,
+    "interpellate": 2,
+    "barmm": 3
+   },
+   "d05a-14381-15589.json": {
+    "tinio-title": 2,
+    "interpellate": 2
+   },
+   "d05a-32098-33306.json": {
+    "tinio-title": 2,
+    "interpellate": 2
+   },
+   "d05a-3264-4472.json": {
+    "tinio-title": 3,
+    "interpellate": 2
+   },
+   "d05b-8642-9850.json": {
+    "interpellate": 3
+   },
+   "d05c-2311-3519.json": {
+    "tinio-title": 2,
+    "interpellate": 3
+   },
+   "d06a-25292-26500.json": {
+    "tinio-title": 2,
+    "interpellate": 1
+   },
+   "d06a-8733-9941.json": {
+    "tinio-title": 1,
+    "interpellate": 1
+   },
+   "d06b-14376-15584.json": {
+    "interpellate": 3,
+    "tinio-antonio": 1,
+    "tinio-title": 1
+   },
+   "d06b-5872-7080.json": {
+    "tinio-title": 2,
+    "interpellate": 4,
+    "co-renee": 1
+   },
+   "d07a-12689-13897.json": {
+    "tinio-title": 2,
+    "interpellate": 1
+   },
+   "d07a-1646-2854.json": {
+    "tinio-title": 3,
+    "interpellate": 1
+   },
+   "d07a-22384-23592.json": {},
+   "d07a-31647-32855.json": {
+    "tinio-title": 2,
+    "interpellate": 2
+   },
+   "d07a-8063-9271.json": {
+    "tinio-title": 4,
+    "interpellate": 6
+   },
+   "d07b-21321-22529.json": {
+    "elago-name": 2,
+    "interpellate": 1
+   },
+   "d07b-8517-9725.json": {
+    "tinio-title": 2,
+    "interpellate": 4
+   },
+   "d08a-7822-9030.json": {
+    "interpellate": 2
+   },
+   "d08b-1421-2629.json": {
+    "interpellate": 5
+   },
+   "d08b-18688-19896.json": {
+    "tinio-title": 1,
+    "tinio-antonio": 1,
+    "interpellate": 2
+   },
+   "d09a-5436-6644.json": {},
+   "d11a-4248-5456.json": {
+    "tinio-title": 11,
+    "interpellate": 1
+   },
+   "d12a-13319-15193.json": {
+    "tinio-title": 10
+   }
+  }
+ }
+}

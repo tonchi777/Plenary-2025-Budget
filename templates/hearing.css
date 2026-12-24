@@ -90,3 +90,13 @@ figure.chart figcaption{font:600 15px/1.35 var(--sans);margin-bottom:4px}
 .chart .src-line{font-size:12px;color:var(--muted);margin:10px 0 0}
 footer.credit{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 .view-note{font-size:13.5px;color:var(--muted);margin:0 0 8px}
+.fix{border-bottom:1px dotted var(--accent);cursor:help;text-decoration:none}
+.seg .when .src{font:10px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.seg .when .src.wiz{color:var(--accent)}
+.gl-group{margin:28px 0 8px}
+.gl-item{padding:10px 0;border-bottom:1px solid var(--line)}
+.gl-item .term{font:600 15px/1.4 var(--sans)}
+.gl-item .exp{font-size:14.5px;margin:2px 0}
+.gl-item .note{font-size:13.5px;color:var(--muted);margin:2px 0;padding:0;border:0;background:none}
+.gl-item .aliases{font:12.5px var(--mono);color:var(--muted)}
+.gl-item .srcs{font-size:12px;color:var(--muted)}

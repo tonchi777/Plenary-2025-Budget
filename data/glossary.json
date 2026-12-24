@@ -1,0 +1,1508 @@
+{
+ "generated": "2026-12-24",
+ "title": "Glossary — FY 2026 budget deliberations (HB 4058)",
+ "about": "Canonical names, acronyms, programs and parliamentary terms used in Rep. Antonio L. Tinio's floor interventions on the FY 2026 General Appropriations Bill (HB 4058), 23 September – 10 October 2025. Names of Members and the journal's wording are from the Journal of the House of Representatives, 20th Congress, First Regular Session, Journal No. 15; programme and agency descriptions are the standard official names, checked against the budgets discussed in the register's narratives.",
+ "entries": [
+  {
+   "id": "house",
+   "term": "House of Representatives",
+   "type": "body",
+   "expansion": "Lower chamber of the Congress of the Philippines",
+   "note": "20th Congress, First Regular Session. Journal No. 15 covers 23 September – 10 October 2025.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "hb4058",
+   "term": "House Bill No. 4058",
+   "type": "measure",
+   "expansion": "FY 2026 General Appropriations Bill (GAB), P6.793 trillion",
+   "note": "The measure under deliberation in the 12 session days of Journal No. 15.",
+   "aliases": [
+    "HB 4058",
+    "House Bill 4058"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "journal-15",
+   "term": "Journal No. 15",
+   "type": "term",
+   "expansion": "Journal of the House of Representatives, 20th Congress, First Regular Session (23 September – 10 October 2025)",
+   "note": "Narrative record of the 12 session days; the register's authority.",
+   "sources": [
+    "Source document"
+   ]
+  },
+  {
+   "id": "dbm",
+   "term": "DBM",
+   "type": "agency",
+   "expansion": "Department of Budget and Management",
+   "note": "Prepares the National Expenditure Program and releases funds (SAROs, special budget requests).",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dof",
+   "term": "DOF",
+   "type": "agency",
+   "expansion": "Department of Finance",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "doh",
+   "term": "DOH",
+   "type": "agency",
+   "expansion": "Department of Health",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "philhealth",
+   "term": "PhilHealth",
+   "type": "agency",
+   "expansion": "Philippine Health Insurance Corporation",
+   "note": "National health insurer; its subsidy and reserve funds were examined, including the ₱60B transferred to the National Treasury in 2025.",
+   "aliases": [
+    "Phil Health",
+    "Philhealth"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "deped",
+   "term": "DepEd",
+   "type": "agency",
+   "expansion": "Department of Education",
+   "aliases": [
+    "Dep Ed",
+    "Deped",
+    "DEPED"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ched",
+   "term": "CHED",
+   "type": "agency",
+   "expansion": "Commission on Higher Education",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "tesda",
+   "term": "TESDA",
+   "type": "agency",
+   "expansion": "Technical Education and Skills Development Authority",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dpwh",
+   "term": "DPWH",
+   "type": "agency",
+   "expansion": "Department of Public Works and Highways",
+   "aliases": [
+    "DPW"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dswd",
+   "term": "DSWD",
+   "type": "agency",
+   "expansion": "Department of Social Welfare and Development",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "da",
+   "term": "DA",
+   "type": "agency",
+   "expansion": "Department of Agriculture",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dar",
+   "term": "DAR",
+   "type": "agency",
+   "expansion": "Department of Agrarian Reform",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "denr",
+   "term": "DENR",
+   "type": "agency",
+   "expansion": "Department of Environment and Natural Resources",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dilg",
+   "term": "DILG",
+   "type": "agency",
+   "expansion": "Department of the Interior and Local Government",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "doj",
+   "term": "DOJ",
+   "type": "agency",
+   "expansion": "Department of Justice",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "doe",
+   "term": "DOE",
+   "type": "agency",
+   "expansion": "Department of Energy",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dti",
+   "term": "DTI",
+   "type": "agency",
+   "expansion": "Department of Trade and Industry",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dfa",
+   "term": "DFA",
+   "type": "agency",
+   "expansion": "Department of Foreign Affairs",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dot",
+   "term": "DOT",
+   "type": "agency",
+   "expansion": "Department of Tourism",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "doe-dotr",
+   "term": "DOTr",
+   "type": "agency",
+   "expansion": "Department of Transportation",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dict",
+   "term": "DICT",
+   "type": "agency",
+   "expansion": "Department of Information and Communications Technology",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dmw",
+   "term": "DMW",
+   "type": "agency",
+   "expansion": "Department of Migrant Workers",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dole",
+   "term": "DOLE",
+   "type": "agency",
+   "expansion": "Department of Labor and Employment",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dnd",
+   "term": "DND",
+   "type": "agency",
+   "expansion": "Department of National Defense",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dnd-snd",
+   "term": "SND",
+   "type": "term",
+   "expansion": "Secretary of National Defense",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dhsud",
+   "term": "DHSUD",
+   "type": "agency",
+   "expansion": "Department of Human Settlements and Urban Development",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "op",
+   "term": "OP",
+   "type": "body",
+   "expansion": "Office of the President",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ovp",
+   "term": "OVP",
+   "type": "body",
+   "expansion": "Office of the Vice President",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "coa",
+   "term": "COA",
+   "type": "agency",
+   "expansion": "Commission on Audit",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "comelec",
+   "term": "COMELEC",
+   "type": "agency",
+   "expansion": "Commission on Elections",
+   "aliases": [
+    "Comilelec",
+    "Comelc"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "chr",
+   "term": "CHR",
+   "type": "agency",
+   "expansion": "Commission on Human Rights",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "csc",
+   "term": "CSC",
+   "type": "agency",
+   "expansion": "Civil Service Commission",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ncip",
+   "term": "NCIP",
+   "type": "agency",
+   "expansion": "National Commission on Indigenous Peoples",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "nica",
+   "term": "NICA",
+   "type": "agency",
+   "expansion": "National Intelligence Coordinating Agency",
+   "note": "Confidential and intelligence funds (CIF) were examined across 2015–2022.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "amlc",
+   "term": "AMLC",
+   "type": "agency",
+   "expansion": "Anti-Money Laundering Council",
+   "note": "Financial intelligence unit of the Philippines.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "pnp",
+   "term": "PNP",
+   "type": "agency",
+   "expansion": "Philippine National Police",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "afp",
+   "term": "AFP",
+   "type": "agency",
+   "expansion": "Armed Forces of the Philippines",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "nia",
+   "term": "NIA",
+   "type": "agency",
+   "expansion": "National Irrigation Administration",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "nea",
+   "term": "NEA",
+   "type": "agency",
+   "expansion": "National Electrification Administration",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "erc",
+   "term": "ERC",
+   "type": "agency",
+   "expansion": "Energy Regulatory Commission",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "mmda-agency",
+   "term": "MMDA",
+   "type": "agency",
+   "expansion": "Metropolitan Manila Development Authority",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "barrmm",
+   "term": "BARMM",
+   "type": "agency",
+   "expansion": "Bangsamoro Autonomous Region in Muslim Mindanao",
+   "aliases": [
+    "Barm"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "opapru",
+   "term": "OPAPRU",
+   "type": "body",
+   "expansion": "Office of the Presidential Adviser on Peace, Reconciliation and Unity",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "pcvf",
+   "term": "PCVF",
+   "type": "body",
+   "expansion": "Presidential Commission on Visiting Forces",
+   "note": "Chaired by the Secretary of Foreign Affairs.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "pcab",
+   "term": "PCAB",
+   "type": "agency",
+   "expansion": "Philippine Contractors Accreditation Board",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "sbma",
+   "term": "SBMA",
+   "type": "agency",
+   "expansion": "Subic Bay Metropolitan Authority",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ceza",
+   "term": "CEZA",
+   "type": "agency",
+   "expansion": "Cagayan Economic Zone Authority",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ibc13",
+   "term": "IBC-13",
+   "type": "agency",
+   "expansion": "Intercontinental Broadcasting Corporation (government-owned television network)",
+   "note": "Employment status of its personnel was raised; a sequestered entity.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "lwua",
+   "term": "LWUA",
+   "type": "agency",
+   "expansion": "Local Water Utilities Administration",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "primewater",
+   "term": "PrimeWater",
+   "type": "agency",
+   "expansion": "PrimeWater Infrastructure Corp., private water concessionaire",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "pagcor",
+   "term": "PAGCOR",
+   "type": "agency",
+   "expansion": "Philippine Amusement and Gaming Corporation",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "gaa",
+   "term": "GAA",
+   "type": "term",
+   "expansion": "General Appropriations Act",
+   "note": "The enacted annual national budget.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "gab",
+   "term": "GAB",
+   "type": "term",
+   "expansion": "General Appropriations Bill",
+   "note": "The budget bill before enactment — here HB 4058, the FY 2026 GAB.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "nep",
+   "term": "NEP",
+   "type": "term",
+   "expansion": "National Expenditure Program",
+   "note": "The President's proposed budget, the DBM's starting document.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "unprogrammed",
+   "term": "unprogrammed appropriations",
+   "type": "term",
+   "expansion": "Standby authority to incur obligations for programmes/projects when excess revenues or new non-revenue sources become available; requires a special budget request.",
+   "note": "Central subject of the first interpellation: ₱250B proposed for 2026; historical series from ₱67.5B in 2016.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "saro",
+   "term": "SARO",
+   "type": "term",
+   "expansion": "Special Allotment Release Order (DBM release document)",
+   "note": "A special budget request (SBR) precedes the SARO; SAROs for unprogrammed appropriations need a financing source.",
+   "aliases": [
+    "SBR",
+    "saros"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "cif",
+   "term": "CIF",
+   "type": "term",
+   "expansion": "confidential and intelligence funds",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "pbb",
+   "term": "PBB",
+   "type": "term",
+   "expansion": "Performance-Based Bonus",
+   "note": "2023 PBB for about one million public school teachers was raised.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "suc",
+   "term": "SUC",
+   "type": "term",
+   "expansion": "state universities and colleges",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "lgus",
+   "term": "LGU",
+   "type": "term",
+   "expansion": "local government unit",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "lgsf",
+   "term": "LGSF",
+   "type": "term",
+   "expansion": "Local Government Support Fund",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "mooe",
+   "term": "MOOE",
+   "type": "term",
+   "expansion": "maintenance and other operating expenses",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ps-term",
+   "term": "PS",
+   "type": "term",
+   "expansion": "personnel services (budget object class)",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "co-term",
+   "term": "CO",
+   "type": "term",
+   "expansion": "capital outlay (budget object class)",
+   "note": "Not to be confused with Rep. Co (Renee Louise).",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ip",
+   "term": "IP",
+   "type": "term",
+   "expansion": "Indigenous peoples",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ofw",
+   "term": "OFW",
+   "type": "term",
+   "expansion": "overseas Filipino worker",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "sme",
+   "term": "SME",
+   "type": "term",
+   "expansion": "small and medium enterprise",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "pamana",
+   "term": "PAMANA",
+   "type": "program",
+   "expansion": "PAyapa at MAsaganang PamayaNAn (Peace and Prosperous Communities) Program",
+   "note": "OPAPRU programme for conflict-affected and vulnerable areas; ₱58.04M was queried.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "edca",
+   "term": "EDCA",
+   "type": "program",
+   "expansion": "Enhanced Defense Cooperation Agreement",
+   "note": "Alongside MDT and VFA, the legal framework for US force access.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "gastpe",
+   "term": "E-GASTPE",
+   "type": "program",
+   "expansion": "Expanded Government Assistance to Students and Teachers in Private Education",
+   "note": "Includes the ESC (Education Service Contracting) subsidies.",
+   "aliases": [
+    "GASTPE",
+    "ESC"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "uaqte",
+   "term": "UAQTE Act",
+   "type": "program",
+   "expansion": "Universal Access to Quality Tertiary Education Act",
+   "note": "Unpaid obligations to SUCs for free higher education were raised.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "hedf",
+   "term": "HEDF",
+   "type": "program",
+   "expansion": "Higher Education Development Fund (CHED)",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "tes-tdp",
+   "term": "TES / TDP",
+   "type": "program",
+   "expansion": "Tertiary Education Subsidy / Tulong Dunong Program (CHED student assistance)",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "aral",
+   "term": "ARAL Program",
+   "type": "program",
+   "expansion": "Academic Recovery and Accessible Learning Program (DepEd)",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "fsl-law",
+   "term": "FSL Law",
+   "type": "law",
+   "expansion": "Filipino Sign Language Act (Republic Act No. 11106)",
+   "note": "Mandates FSL interpreters for the deaf community in courts, etc.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "4ps",
+   "term": "4Ps",
+   "type": "program",
+   "expansion": "Pantawid Pamilyang Pilipino Program (conditional cash transfer, DSWD)",
+   "aliases": [
+    "four piece law",
+    "Four Ps"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "lng",
+   "term": "LNG",
+   "type": "term",
+   "expansion": "liquefied natural gas",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "cernet",
+   "term": "CERNET",
+   "type": "program",
+   "expansion": "Community Empowerment Resource Network, Inc.",
+   "note": "Small NGO whose assets were raised.",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "pied",
+   "term": "IPEd",
+   "type": "program",
+   "expansion": "Indigenous Peoples Education Program (DepEd)",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "sned",
+   "term": "SNEd",
+   "type": "program",
+   "expansion": "Special Needs Education Program (DepEd)",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "interpellation",
+   "term": "interpellation",
+   "type": "term",
+   "expansion": "The period when Members question a sponsor on the floor about a measure or budget",
+   "aliases": [
+    "interpolate",
+    "interpolation",
+    "interpelate",
+    "interpelation",
+    "interpelator"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "turno-en-contra",
+   "term": "turno en contra",
+   "type": "term",
+   "expansion": "The reply in opposition, given by a Member against a measure or a sponsor's position",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "viva-voce",
+   "term": "viva voce",
+   "type": "term",
+   "expansion": "A vote taken by voice in the chamber",
+   "aliases": [
+    "via voice",
+    "viva voice"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "manifestation",
+   "term": "manifestation",
+   "type": "term",
+   "expansion": "A brief statement to the Chair, recorded without full debate",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "objection",
+   "term": "objection",
+   "type": "term",
+   "expansion": "A formal objection to a motion or proceeding",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "quorum",
+   "term": "quorum",
+   "type": "term",
+   "expansion": "The minimum number of Members required for the House to transact business",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "sandigan",
+   "term": "Sandiganbayan",
+   "type": "term",
+   "expansion": "The anti-graft court of the Philippines",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "bicam",
+   "term": "bicameral conference committee",
+   "type": "term",
+   "expansion": "The joint House–Senate committee that reconciles disagreeing versions of a bill",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "tinio",
+   "term": "Tinio",
+   "type": "person",
+   "expansion": "Rep. Antonio L. Tinio, ACT Teachers Party-list — Deputy Minority Leader (interpellator in this record)",
+   "aliases": [
+    "Tino",
+    "Tinho",
+    "Eltinho",
+    "Antonio Tinho"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "elago",
+   "term": "Elago",
+   "type": "person",
+   "expansion": "Rep. Sarah Jane Elago, Gabriela Women's Party",
+   "aliases": [
+    "Ilago",
+    "Alago"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "co-renee",
+   "term": "Co (Renee Louise)",
+   "type": "person",
+   "expansion": "Rep. Renee Louise Co",
+   "aliases": [
+    "Rene Luisco",
+    "Rene Luis Co",
+    "Renee Louise Co"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "suansing-ma",
+   "term": "Suansing (Mikaela Angela)",
+   "type": "person",
+   "expansion": "Rep. Mikaela Angela Suansing — Chairperson, Committee on Appropriations (budget sponsor)",
+   "aliases": [
+    "Suansing"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "suansing-bv",
+   "term": "Suansing (Bella Vanessa)",
+   "type": "person",
+   "expansion": "Rep. Bella Vanessa Suansing",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dy-speaker",
+   "term": "Dy (Faustino)",
+   "type": "person",
+   "expansion": "Speaker Faustino 'Bojie' G. Dy III",
+   "aliases": [
+    "Speaker Dy"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "marcos-fa",
+   "term": "Marcos (Ferdinand Alexander)",
+   "type": "person",
+   "expansion": "Rep. Ferdinand Alexander A. Marcos — Majority Leader",
+   "aliases": [
+    "Majority Leader Marcos"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "erice",
+   "term": "Erice",
+   "type": "person",
+   "expansion": "Rep. Edgar R. Erice — Minority Leader",
+   "aliases": [
+    "Erise",
+    "Eric"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "libanan",
+   "term": "Libanan",
+   "type": "person",
+   "expansion": "Rep. Marcelino C. Libanan — Minority Leader (earlier in the session)",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "garin",
+   "term": "Garin",
+   "type": "person",
+   "expansion": "Rep. Janette L. Garin — Deputy Speaker",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "romualdez-fm",
+   "term": "Romualdez (Ferdinand Martin)",
+   "type": "person",
+   "expansion": "Rep. Ferdinand Martin Romualdez",
+   "aliases": [
+    "Romaldes",
+    "Romalde"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "romulo",
+   "term": "Romulo",
+   "type": "person",
+   "expansion": "Rep. Roman Romulo — Chairperson, Committee on Basic Education and Culture",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "salceda",
+   "term": "Salceda",
+   "type": "person",
+   "expansion": "Rep. Joey Sarte Salceda",
+   "aliases": [
+    "Salseda",
+    "Salceda"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "cua",
+   "term": "Cua",
+   "type": "person",
+   "expansion": "Rep. Cua — sponsor/respondent on NCIP matters in the register",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "lagman",
+   "term": "Lagman",
+   "type": "person",
+   "expansion": "Rep. Edcel C. Lagman",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "poe-brian",
+   "term": "Poe (Brian)",
+   "type": "person",
+   "expansion": "Rep. Brian Poe",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "tan-keith",
+   "term": "Tan (Keith Micah)",
+   "type": "person",
+   "expansion": "Rep. Keith Micah Tan",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "de-jesus",
+   "term": "De Jesus",
+   "type": "person",
+   "expansion": "Rep. Presley C. De Jesus",
+   "aliases": [
+    "De Hesus",
+    "Presley De Hesus"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "san-fernando",
+   "term": "San Fernando",
+   "type": "person",
+   "expansion": "Rep. Elijah Rumbaoa San Fernando",
+   "aliases": [
+    "Elijah San Fernando"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "nazal",
+   "term": "Nazal",
+   "type": "person",
+   "expansion": "Rep. Robert Nazal",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dagooc",
+   "term": "Dagooc",
+   "type": "person",
+   "expansion": "Rep. Sergio C. Dagooc",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "lagdameo-monique",
+   "term": "Lagdameo (Monique Yazmin Maria)",
+   "type": "person",
+   "expansion": "Rep. Monique Yazmin Maria Lagdameo",
+   "aliases": [
+    "Lagdameo"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "biron",
+   "term": "Biron",
+   "type": "person",
+   "expansion": "Rep. Ferjenel Biron — Deputy Speaker",
+   "aliases": [
+    "Bilon"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "gonzales-cs",
+   "term": "Gonzales (Christopher Sheen)",
+   "type": "person",
+   "expansion": "Rep. Christopher Sheen Gonzales",
+   "aliases": [
+    "Gonzalez"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "garcia-albert",
+   "term": "Garcia (Albert)",
+   "type": "person",
+   "expansion": "Rep. Albert Garcia",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "garcia-ma",
+   "term": "Garcia (Maria Angela)",
+   "type": "person",
+   "expansion": "Rep. Maria Angela Garcia",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "fuentebella",
+   "term": "Fuentebella",
+   "type": "person",
+   "expansion": "Rep. Fuentebella",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "angara",
+   "term": "Angara",
+   "type": "person",
+   "expansion": "Rep. Angara",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "singson-ronald",
+   "term": "Singson (Ronald)",
+   "type": "person",
+   "expansion": "Rep. Ronald Singson",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "bondoc",
+   "term": "Bondoc",
+   "type": "person",
+   "expansion": "Rep. Bondoc",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ungab",
+   "term": "Ungab",
+   "type": "person",
+   "expansion": "Rep. Isidro Ungab",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "cagas",
+   "term": "Cagas",
+   "type": "person",
+   "expansion": "Rep. Cagas",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "hernandez",
+   "term": "Hernandez",
+   "type": "person",
+   "expansion": "Rep. Hernandez",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "alvarez-jose",
+   "term": "Alvarez (Jose)",
+   "type": "person",
+   "expansion": "Rep. Jose Alvarez",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "zamora-mc",
+   "term": "Zamora (Maria Carmen)",
+   "type": "person",
+   "expansion": "Rep. Maria Carmen Zamora",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "momo",
+   "term": "Momo",
+   "type": "person",
+   "expansion": "Rep. Momo",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ongchuan",
+   "term": "Ongchuan",
+   "type": "person",
+   "expansion": "Rep. Ongchuan",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "adiong",
+   "term": "Adiong",
+   "type": "person",
+   "expansion": "Rep. Adiong",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "baronda",
+   "term": "Baronda",
+   "type": "person",
+   "expansion": "Rep. Baronda",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "balindong",
+   "term": "Balindong",
+   "type": "person",
+   "expansion": "Rep. Balindong — Deputy Speaker",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "singson-meehan",
+   "term": "Singson-Meehan",
+   "type": "person",
+   "expansion": "Rep. Kristine Singson-Meehan — Deputy Speaker",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "khonghun",
+   "term": "Khonghun",
+   "type": "person",
+   "expansion": "Rep. Khonghun — Deputy Speaker",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ortega",
+   "term": "Ortega",
+   "type": "person",
+   "expansion": "Rep. Ortega — Deputy Speaker",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "mendoza-ds",
+   "term": "Mendoza",
+   "type": "person",
+   "expansion": "Rep. Mendoza — Deputy Speaker",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "emano",
+   "term": "Emano",
+   "type": "person",
+   "expansion": "Rep. Emano — Deputy Speaker",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "guintu",
+   "term": "Guintu",
+   "type": "person",
+   "expansion": "Rep. Guintu",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "marcoleta",
+   "term": "Marcoleta",
+   "type": "person",
+   "expansion": "Rep. Marcoleta",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "de-lima",
+   "term": "De Lima",
+   "type": "person",
+   "expansion": "Rep. Leila M. De Lima",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "diokno",
+   "term": "Diokno",
+   "type": "person",
+   "expansion": "Rep. Diokno",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "bag-ao",
+   "term": "Bag-ao",
+   "type": "person",
+   "expansion": "Rep. Kaka J. Bag-ao",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "dadah-kiram",
+   "term": "Dadah Kiram",
+   "type": "person",
+   "expansion": "Rep. Dadah Kiram",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "mastura",
+   "term": "Mastura",
+   "type": "person",
+   "expansion": "Rep. Mastura",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "bocobo",
+   "term": "Bocobo",
+   "type": "person",
+   "expansion": "Rep. Bocobo",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "collantes",
+   "term": "Collantes",
+   "type": "person",
+   "expansion": "Rep. Collantes",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "lagon",
+   "term": "Lagon",
+   "type": "person",
+   "expansion": "Rep. Lagon",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "lipana",
+   "term": "Lipana",
+   "type": "person",
+   "expansion": "Rep. Lipana",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "yamsuan",
+   "term": "Yamsuan",
+   "type": "person",
+   "expansion": "Rep. Yamsuan",
+   "aliases": [
+    "Yam Suan",
+    "Yamusan"
+   ],
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "recto",
+   "term": "Recto",
+   "type": "person",
+   "expansion": "Rep. Recto (as recorded in the Journal)",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "tolentino",
+   "term": "Tolentino",
+   "type": "person",
+   "expansion": "Rep. Tolentino",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "espina",
+   "term": "Espina",
+   "type": "person",
+   "expansion": "Rep. Espina",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "barzaga",
+   "term": "Barzaga",
+   "type": "person",
+   "expansion": "Rep. Barzaga",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "ramba",
+   "term": "Rama",
+   "type": "person",
+   "expansion": "Rep. Rama",
+   "sources": [
+    "Journal No. 15"
+   ]
+  },
+  {
+   "id": "roman",
+   "term": "Roman",
+   "type": "person",
+   "expansion": "Rep. Roman",
+   "sources": [
+    "Journal No. 15"
+   ]
+  }
+ ]
+}

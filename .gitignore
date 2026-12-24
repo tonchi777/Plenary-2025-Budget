@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+experiments/
+data/wizper/_errors.log
+data/wizper/_failures.log
+data/wizper/_progress.log
