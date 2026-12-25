@@ -106,7 +106,10 @@ BY_DAY = {d["day"]: d for d in DAYS}
 
 TYPE_SHORT = {
     "Interpellation": "Interpellation",
-    "Interpellation (continuation)": "Interpellation (cont.)",
+    # The Journal's own '(Continuation)' wording is kept verbatim in each entry's heading label
+    # and in data/register.json; in display a continuation is simply a later part of the
+    # interpellation, so it carries no separate type label.
+    "Interpellation (continuation)": "Interpellation",
     "Manifestation": "Manifestation",
     "Proposed amendment": "Proposed amendment",
     "Objection": "Objection",
@@ -389,9 +392,9 @@ recognises Representative Tinio for that interpellation.</p>
     by_n = {r["n"]: r for r in rows}
     parts.append(
         '<h2 id="interpellations">The interpellations: the whole and its parts</h2>\n'
-        f'<p class="note">Consolidated by the agency or fund interpellated. The Journal&rsquo;s '
+        f'<p class="note">Consolidated by the agency or fund interpellated: the Journal&rsquo;s '
         f'{len([r for r in rows if "Interpellation" in r["type"]])} interpellation headings '
-        f'(36 <i>Interpellation</i> + 13 <i>Continuation</i>) are <b>{len(IP_GROUPS)} '
+        f'(13 of them marked <i>(Continuation)</i> by the Journal) are <b>{len(IP_GROUPS)} '
         'interpellations</b>, each listed here with its parts (the Journal&rsquo;s separate '
         'headings, by topic). The other floor headings are below the list. The '
         '<a href="#day-1">day-by-day record</a> keeps all '
@@ -483,8 +486,9 @@ recognises Representative Tinio for that interpellation.</p>
 <h2 id="how-to-read">How to read this page</h2>
 <ul>
 <li><b>What is counted.</b> One entry per ALL-CAPS Journal heading naming Representative Tinio
-&mdash; <i>Interpellation</i>, <i>(Continuation)</i> where the Journal splits a session&rsquo;s
-interpellation across pages or interruptions, <i>Proposed amendment</i>, <i>Objection</i>,
+&mdash; <i>Interpellation</i> (or <i>(Continuation)</i>, the Journal&rsquo;s own heading where it
+resumes an interpellation across pages or interruptions; shown as <i>Interpellation</i> here and
+kept verbatim in the entry&rsquo;s quoted heading), <i>Proposed amendment</i>, <i>Objection</i>,
 <i>Viva voce voting</i>, <i>Manifestation</i>, <i>Turno en contra speech</i>. {len(rows)} entries
 across {n_days} of the {len(DAYS)} session days. Roll calls, certifications, and mere mentions of
 his name are not entries.</li>
@@ -632,8 +636,9 @@ never corrected. The Journal remains the official text.</li>
 Chair recognises Representative Tinio, located in the transcript and checked against the video part
 it falls in; where it could not be established the chip is omitted.</li>
 <li><b>The journal is one issue covering twelve session days.</b> Day 10 (7 October 2025) carries no
-Tinio heading. Entries marked <i>(continuation)</i> are the Journal&rsquo;s own headings for the
-resumed interpellation.</li>
+Tinio heading. The {sum(1 for r in rows if 'continuation' in r['type'])} headings the Journal marks
+<i>(continuation)</i> are shown as parts of their interpellation (as on the hub); their Journal
+wording is kept under each entry.</li>
 </ul>
 <footer class="credit">
 Journal of the House of Representatives, 20th Congress, First Regular Session, Journal No. 15
