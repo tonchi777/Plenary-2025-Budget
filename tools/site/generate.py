@@ -350,71 +350,48 @@ def build_hub():
     with_tc = WITH_TC
 
     parts = [head(
-        f"Rep. Tinio on the FY 2026 budget: {len(IP_GROUPS)} interpellations, "
-        f"{len(rows)} Journal entries, with the session video",
-        "Every time the Journal of the House records Rep. Antonio L. Tinio taking the floor during "
-        "the FY 2026 General Appropriations Bill (HB 4058) deliberations, 23 September to 10 "
-        "October 2025, linked to timecodes in the House session video.")]
+        "Rep. Tinio on the 2026 national budget: the agencies and funds he questioned",
+        "Rep. Antonio L. Tinio's 35 interpellations on the FY 2026 national budget — unprogrammed "
+        "appropriations, flood control, EDCA, the Ombudsman, TESDA and more — with the Journal "
+        "record, the House session video and a transcript.")]
     parts.append(f"""<div class="wrap">
 <header class="top">
-  <div class="eyebrow">20th Congress &middot; House of Representatives &middot; Journal No. 15 &middot; First Regular Session</div>
-  <h1>Rep. Tinio on the FY 2026 budget: {len(IP_GROUPS)} interpellations, {len(rows)} Journal entries, with the session video</h1>
+  <div class="eyebrow">20th Congress &middot; House of Representatives &middot; FY 2026 budget &middot; HB 4058</div>
+  <h1>Rep. Tinio on the 2026 national budget: the agencies and funds he questioned</h1>
   <div class="meta">
-    <span><b>HB 4058</b> &middot; FY 2026 General Appropriations Bill</span>
     <span><b>{len(IP_GROUPS)}</b> interpellations</span>
-    <span><b>{len(rows)}</b> Journal entries ({n_interp_head} interpellations + {n_cont} continuation headings + {n_other_head} other headings)</span>
     <span><b>{len(DAYS)}</b> session days, {long_date(DAYS[0]['date'])} &ndash; {long_date(DAYS[-1]['date'])}</span>
-    <span><b>{n_parts}</b> session videos, {dur_text(total_vid_sec)} on the official House channel</span>
+    <span><b>{n_parts}</b> House session videos, {dur_text(total_vid_sec)}</span>
     <span><a href="/plenary/glossary.html">Glossary of names and terms</a></span>
   </div>
 </header>
 
-<p>This is the record of Rep. Antonio L. Tinio&rsquo;s interpellations on the proposed 2026 national
-budget. Every entry below is what the <b>Journal of the House of Representatives</b> (Journal No. 15,
-20th Congress, First Regular Session) records him doing on the floor: the section heading, the
-Journal&rsquo;s narrative of the exchange, and the page it is on. On the <b>agency or fund
-interpellated</b>, the Journal&rsquo;s {n_interp_head} interpellation headings and {n_cont}
-<i>(Continuation)</i> headings consolidate into <b>{len(IP_GROUPS)}
-interpellations</b> &mdash; one continuous exchange on one agency or fund, its topics shown as
-parts &mdash; plus <b>{len(OTHER_ACTIONS)} other floor actions</b> from the remaining
-{n_other_head} headings (a manifestation, a turno en contra and the period of amendments on
-unprogrammed appropriations, {n_other_head - 2} headings). Each entry carries a timecode chip
-&mdash; the first link reads that moment in the transcript, the &#9654; opens the House&rsquo;s own
-session video on YouTube at the second he begins.</p>
+<p>In the House&rsquo;s debates on the FY 2026 General Appropriations Bill (HB 4058), Rep. Antonio L.
+Tinio questioned the budget sponsors on how public money is spent &mdash; from unprogrammed
+appropriations and flood control to the Office of the President&rsquo;s confidential funds, DND and
+the EDCA sites, DPWH, DepEd, TESDA, DICT, and the PCO and IBC-13.</p>
 
-<p>The Journal is a narrative summary, not a verbatim record. The transcript behind each day&rsquo;s
-page is machine speech recognition of the session video. Neither is a substitute for the other: the
-Journal gives the official account with its page citation; the video and its transcript show the
-words as spoken. Where the two can be reconciled, the timecode points to the moment the Chair
-recognises Representative Tinio for that interpellation.</p>
+<p>This page keeps each interpellation whole &mdash; the agency or fund questioned &mdash; with its
+topics as parts. For each part you can read the official Journal account, watch the moment in the
+House session video from the second he begins, and read the transcript of what was said.</p>
 
-<table class="table-wrap" aria-label="Summary">
-<thead><tr><th>Type</th><th class="num">Entries</th></tr></thead>
-<tbody>
-{''.join(f'<tr><td>{esc(k)}</td><td class="num">{v}</td></tr>' for k, v in sorted(type_counts.items(), key=lambda x: -x[1]))}
-</tbody></table>
-<p class="note" id="continuations"><b>Note on continuations.</b> The Journal prints {n_cont} of its
-{len(rows)} headings as <i>INTERPELLATION OF REPRESENTATIVE TINIO (Continuation)</i> &mdash; the
-same interpellation resumed after an interruption or a page break, not a separate kind of floor
-action. The table therefore counts only the {n_interp_head} headings the Journal prints as
-<i>Interpellation</i>: {n_interp_head} interpellation + {n_other_head} other headings +
-{n_cont} continuation headings = {len(rows)} entries. On this page the continuations appear as the
-later parts of their interpellation (<a href="#interpellations">see the interpellations list below</a>).</p>
+<p class="note">The <b>Journal</b> is a narrative summary, not a verbatim record; the transcript is
+machine speech recognition. Neither substitutes for the other: the Journal gives the official
+account with its page citation; the video and transcript show the words as spoken.</p>
 """)
 
     # --- The interpellations: the whole and its parts ---
     by_n = {r["n"]: r for r in rows}
     parts.append(
-        '<h2 id="interpellations">The interpellations: the whole and its parts</h2>\n'
-        f'<p class="note">Consolidated by the agency or fund interpellated: the Journal&rsquo;s '
-        f'{n_interp_head} interpellation headings and {n_cont} <i>(Continuation)</i> headings '
-        f'are <b>{len(IP_GROUPS)} '
-        'interpellations</b>, each listed here with its parts (the Journal&rsquo;s separate '
-        'headings, by topic). The other floor headings are below the list. The '
-        '<a href="#day-1">day-by-day record</a> keeps all '
-        f'{len(rows)} Journal entries in order.</p>\n<div class="iplist">')
+        f'<h2 id="interpellations">The {len(IP_GROUPS)} interpellations: the whole and its parts</h2>\n'
+        f'<p class="note">Counted by the agency or fund interpellated: each card is one '
+        'interpellation, with its parts (the Journal&rsquo;s separate headings, by topic) linked. '
+        'Then the <a href="#other">other floor actions</a>, and '
+        '<a href="#counted">how the count is derived from the Journal</a>.</p>\n<div class="iplist">')
     for g in IP_GROUPS + OTHER_ACTIONS:
         is_act = g in OTHER_ACTIONS
+        if is_act and g is OTHER_ACTIONS[0]:
+            parts.append('</div>\n<h3 id="other">Other floor actions</h3>\n<div class="iplist">')
         day = g["day"]
         d = BY_DAY[day]
         ns = g["n"]
@@ -526,6 +503,31 @@ the Journal records no Tinio heading. Bills and resolutions authored or co-autho
 authorship lists) are excluded, as is the sponsor&rsquo;s period of sponsorship and debate by other
 members unless the Journal attributes a heading to him.</li>
 </ul>
+
+<h3 id="counted">How the record is counted</h3>
+<p>The Journal prints <b>{n_interp_head}</b> headings as <i>INTERPELLATION OF REPRESENTATIVE
+TINIO</i>, <b>{n_cont}</b> as <i>&hellip; (Continuation)</i> &mdash; the same interpellation
+resumed after an interruption or a page break &mdash; and <b>{n_other_head}</b> other headings:
+{n_interp_head} + {n_cont} + {n_other_head} = {len(rows)} Journal entries. The table counts the
+headings by type, leaving the continuations to the note.</p>
+
+<table class="table-wrap" aria-label="Journal headings by type">
+<thead><tr><th>Type</th><th class="num">Journal headings</th></tr></thead>
+<tbody>
+{''.join(f'<tr><td>{esc(k)}</td><td class="num">{v}</td></tr>' for k, v in sorted(type_counts.items(), key=lambda x: -x[1]))}
+</tbody>
+<tfoot><tr><td>Total counted here</td><td class="num">{sum(type_counts.values())}</td></tr></tfoot>
+</table>
+<p class="note" id="continuations"><b>Why {len(IP_GROUPS)} interpellations, not {n_interp_head}.</b>
+The {n_interp_head} headings printed as <i>Interpellation</i> and the {n_cont} printed as
+<i>(Continuation)</i> are {n_interp_head + n_cont} interpellation headings. Consolidated by the
+agency or fund interpellated they are the <b>{len(IP_GROUPS)} interpellations</b> on this page: the
+{n_cont - 1} continuations resume the interpellation they follow and are shown as its later parts;
+two pairs of headings describe a single exchange in the Journal&rsquo;s narrative (#1 and #3,
+unprogrammed appropriations; #36 and #39, Office of the President); and #32 (NCIP) is kept as its
+own interpellation although the Journal prints it as a continuation. The {n_other_head} other
+headings are the {len(OTHER_ACTIONS)} other floor actions: 2 proposed amendments, 2 objections and
+2 viva voce votes (the day-12 period of amendments), 1 manifestation, 1 turno en contra.</p>
 
 <footer class="credit">
 Journal of the House of Representatives, 20th Congress, First Regular Session, Journal No. 15
