@@ -1,6 +1,6 @@
 {
  "about": "Consolidation of the 57 Journal headings into 35 interpellations (one continuous exchange on one agency or fund) plus 3 other floor actions. Each group -> member entry numbers. Derived from the Journal narrative; the 'n' list is the whole, the members are its parts.",
- "note": "Counting: 49 interpellation headings (36 Interpellation + 13 Interpellation (continuation)) -> 35 interpellations; plus 1 manifestation (47), 1 turno en contra (49) and the period of amendments on unprogrammed appropriations (52-57, two amendments each with objection and viva voce) = 57 Journal entries.",
+ "note": "Counting: the Journal's 57 headings = 36 Interpellation headings + 13 Interpellation (continuation) headings + 8 other headings. The 36 + 13 consolidate into 35 interpellations; the other 8 are 1 manifestation (47), 1 turno en contra (49) and the period of amendments on unprogrammed appropriations (52-57: two amendments, each with an objection and a viva voce vote).",
  "interpellations": [
   {
    "id": "unprogrammed-general",

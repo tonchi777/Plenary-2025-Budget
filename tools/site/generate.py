@@ -336,8 +336,13 @@ def build_hub():
     rows = REG
     n_days = len({r["day_no"] for r in rows})
     # totals
+    n_cont = sum(1 for r in rows if "continuation" in r["type"])
+    n_interp_head = sum(1 for r in rows if r["type"] == "Interpellation")
+    n_other_head = len(rows) - n_interp_head - n_cont
     type_counts = {}
     for r in rows:
+        if "continuation" in r["type"]:
+            continue  # counted in the note under the table, not as a separate type
         t = TYPE_SHORT.get(r["type"], r["type"])
         type_counts[t] = type_counts.get(t, 0) + 1
     total_vid_sec = sum(p["dur"] for d in DAYS for p in d["parts"])
@@ -357,7 +362,7 @@ def build_hub():
   <div class="meta">
     <span><b>HB 4058</b> &middot; FY 2026 General Appropriations Bill</span>
     <span><b>{len(IP_GROUPS)}</b> interpellations</span>
-    <span><b>{len(rows)}</b> Journal entries ({len([r for r in rows if 'Interpellation' in r['type']])} interpellation headings + {len(rows) - len([r for r in rows if 'Interpellation' in r['type']])} other floor headings)</span>
+    <span><b>{len(rows)}</b> Journal entries ({n_interp_head} interpellations + {n_cont} continuation headings + {n_other_head} other headings)</span>
     <span><b>{len(DAYS)}</b> session days, {long_date(DAYS[0]['date'])} &ndash; {long_date(DAYS[-1]['date'])}</span>
     <span><b>{n_parts}</b> session videos, {dur_text(total_vid_sec)} on the official House channel</span>
     <span><a href="/plenary/glossary.html">Glossary of names and terms</a></span>
@@ -368,10 +373,12 @@ def build_hub():
 budget. Every entry below is what the <b>Journal of the House of Representatives</b> (Journal No. 15,
 20th Congress, First Regular Session) records him doing on the floor: the section heading, the
 Journal&rsquo;s narrative of the exchange, and the page it is on. On the <b>agency or fund
-interpellated</b>, the Journal&rsquo;s {len(rows)} headings consolidate into <b>{len(IP_GROUPS)}
+interpellated</b>, the Journal&rsquo;s {n_interp_head} interpellation headings and {n_cont}
+<i>(Continuation)</i> headings consolidate into <b>{len(IP_GROUPS)}
 interpellations</b> &mdash; one continuous exchange on one agency or fund, its topics shown as
-parts &mdash; plus <b>{len(OTHER_ACTIONS)} other floor actions</b> (a manifestation, a turno en
-contra and the period of amendments on unprogrammed appropriations). Each entry carries a timecode chip
+parts &mdash; plus <b>{len(OTHER_ACTIONS)} other floor actions</b> from the remaining
+{n_other_head} headings (a manifestation, a turno en contra and the period of amendments on
+unprogrammed appropriations, {n_other_head - 2} headings). Each entry carries a timecode chip
 &mdash; the first link reads that moment in the transcript, the &#9654; opens the House&rsquo;s own
 session video on YouTube at the second he begins.</p>
 
@@ -386,6 +393,13 @@ recognises Representative Tinio for that interpellation.</p>
 <tbody>
 {''.join(f'<tr><td>{esc(k)}</td><td class="num">{v}</td></tr>' for k, v in sorted(type_counts.items(), key=lambda x: -x[1]))}
 </tbody></table>
+<p class="note" id="continuations"><b>Note on continuations.</b> The Journal prints {n_cont} of its
+{len(rows)} headings as <i>INTERPELLATION OF REPRESENTATIVE TINIO (Continuation)</i> &mdash; the
+same interpellation resumed after an interruption or a page break, not a separate kind of floor
+action. The table therefore counts only the {n_interp_head} headings the Journal prints as
+<i>Interpellation</i>: {n_interp_head} interpellation + {n_other_head} other headings +
+{n_cont} continuation headings = {len(rows)} entries. On this page the continuations appear as the
+later parts of their interpellation (<a href="#interpellations">see the interpellations list below</a>).</p>
 """)
 
     # --- The interpellations: the whole and its parts ---
@@ -393,8 +407,8 @@ recognises Representative Tinio for that interpellation.</p>
     parts.append(
         '<h2 id="interpellations">The interpellations: the whole and its parts</h2>\n'
         f'<p class="note">Consolidated by the agency or fund interpellated: the Journal&rsquo;s '
-        f'{len([r for r in rows if "Interpellation" in r["type"]])} interpellation headings '
-        f'(13 of them marked <i>(Continuation)</i> by the Journal) are <b>{len(IP_GROUPS)} '
+        f'{n_interp_head} interpellation headings and {n_cont} <i>(Continuation)</i> headings '
+        f'are <b>{len(IP_GROUPS)} '
         'interpellations</b>, each listed here with its parts (the Journal&rsquo;s separate '
         'headings, by topic). The other floor headings are below the list. The '
         '<a href="#day-1">day-by-day record</a> keeps all '
