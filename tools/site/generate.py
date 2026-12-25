@@ -42,6 +42,26 @@ def subject_prefix(n):
     s = subject(n)
     return f"{esc(s)} &mdash; " if s else ""
 
+
+# ---------- interpellation groups (whole ← parts) ----------
+INTERP_FILE = ROOT / "data" / "interpellations.json"
+INTERP_DATA = json.loads(INTERP_FILE.read_text(encoding="utf-8")) if INTERP_FILE.exists() else {}
+IP_GROUPS = INTERP_DATA.get("interpellations", [])
+OTHER_ACTIONS = INTERP_DATA.get("other_floor_actions", [])
+PART_OF = {}
+for _g in IP_GROUPS:
+    for _i, _n in enumerate(_g["n"], 1):
+        PART_OF[_n] = {"g": _g, "kind": "ip", "i": _i, "total": len(_g["n"])}
+for _g in OTHER_ACTIONS:
+    for _i, _n in enumerate(_g["n"], 1):
+        PART_OF[_n] = {"g": _g, "kind": "act", "i": _i, "total": len(_g["n"])}
+
+THEMES = [
+    {"title": "Unprogrammed appropriations",
+     "n": [1, 2, 3, 4, 5, 36, 37, 38, 39, 48, 52, 53, 54, 55, 56, 57]},
+    {"title": "DPWH flood control", "n": [29, 30, 49]},
+]
+
 M1, M2, M3 = "\x01", "\x02", "\x03"
 
 
@@ -322,19 +342,21 @@ def build_hub():
     with_tc = WITH_TC
 
     parts = [head(
-        "Rep. Tinio on the FY 2026 budget: every floor intervention, with the session video",
+        f"Rep. Tinio on the FY 2026 budget: {len(IP_GROUPS)} interpellations, "
+        f"{len(rows)} Journal entries, with the session video",
         "Every time the Journal of the House records Rep. Antonio L. Tinio taking the floor during "
         "the FY 2026 General Appropriations Bill (HB 4058) deliberations, 23 September to 10 "
         "October 2025, linked to timecodes in the House session video.")]
     parts.append(f"""<div class="wrap">
 <header class="top">
   <div class="eyebrow">20th Congress &middot; House of Representatives &middot; Journal No. 15 &middot; First Regular Session</div>
-  <h1>Rep. Tinio on the FY 2026 budget: {len(rows)} floor interventions, day by day, with the session video</h1>
+  <h1>Rep. Tinio on the FY 2026 budget: {len(IP_GROUPS)} interpellations, {len(rows)} Journal entries, with the session video</h1>
   <div class="meta">
     <span><b>HB 4058</b> &middot; FY 2026 General Appropriations Bill</span>
+    <span><b>{len(IP_GROUPS)}</b> interpellations</span>
+    <span><b>{len(rows)}</b> Journal entries ({len([r for r in rows if 'Interpellation' in r['type']])} interpellation headings + {len(rows) - len([r for r in rows if 'Interpellation' in r['type']])} other floor headings)</span>
     <span><b>{len(DAYS)}</b> session days, {long_date(DAYS[0]['date'])} &ndash; {long_date(DAYS[-1]['date'])}</span>
     <span><b>{n_parts}</b> session videos, {dur_text(total_vid_sec)} on the official House channel</span>
-    <span><b>{len(rows)}</b> Journal entries</span>
     <span><a href="/plenary/glossary.html">Glossary of names and terms</a></span>
   </div>
 </header>
@@ -342,7 +364,11 @@ def build_hub():
 <p>This is the record of Rep. Antonio L. Tinio&rsquo;s interpellations on the proposed 2026 national
 budget. Every entry below is what the <b>Journal of the House of Representatives</b> (Journal No. 15,
 20th Congress, First Regular Session) records him doing on the floor: the section heading, the
-Journal&rsquo;s narrative of the exchange, and the page it is on. Each entry carries a timecode chip
+Journal&rsquo;s narrative of the exchange, and the page it is on. On the <b>agency or fund
+interpellated</b>, the Journal&rsquo;s {len(rows)} headings consolidate into <b>{len(IP_GROUPS)}
+interpellations</b> &mdash; one continuous exchange on one agency or fund, its topics shown as
+parts &mdash; plus <b>{len(OTHER_ACTIONS)} other floor actions</b> (a manifestation, a turno en
+contra and the period of amendments on unprogrammed appropriations). Each entry carries a timecode chip
 &mdash; the first link reads that moment in the transcript, the &#9654; opens the House&rsquo;s own
 session video on YouTube at the second he begins.</p>
 
@@ -358,6 +384,54 @@ recognises Representative Tinio for that interpellation.</p>
 {''.join(f'<tr><td>{esc(k)}</td><td class="num">{v}</td></tr>' for k, v in sorted(type_counts.items(), key=lambda x: -x[1]))}
 </tbody></table>
 """)
+
+    # --- The interpellations: the whole and its parts ---
+    by_n = {r["n"]: r for r in rows}
+    parts.append(
+        '<h2 id="interpellations">The interpellations: the whole and its parts</h2>\n'
+        f'<p class="note">Consolidated by the agency or fund interpellated. The Journal&rsquo;s '
+        f'{len([r for r in rows if "Interpellation" in r["type"]])} interpellation headings '
+        f'(36 <i>Interpellation</i> + 13 <i>Continuation</i>) are <b>{len(IP_GROUPS)} '
+        'interpellations</b>, each listed here with its parts (the Journal&rsquo;s separate '
+        'headings, by topic). The other floor headings are below the list. The '
+        '<a href="#day-1">day-by-day record</a> keeps all '
+        f'{len(rows)} Journal entries in order.</p>\n<div class="iplist">')
+    for g in IP_GROUPS + OTHER_ACTIONS:
+        is_act = g in OTHER_ACTIONS
+        day = g["day"]
+        d = BY_DAY[day]
+        ns = g["n"]
+        pp = sorted({by_n[n]["page_start"] for n in ns})
+        pspan = f'p.&nbsp;{pp[0]}' if len(pp) == 1 else f'pp.&nbsp;{pp[0]}&ndash;{pp[-1]}'
+        h3 = g["title"]
+        if is_act:
+            h3 = f'{g["title"]}'
+        sponsor = (f' &middot; {esc(g["sponsor"])}' if g.get("sponsor") else "")
+        cnt = f'{len(ns)} part' + ('' if len(ns) == 1 else 's')
+        parts.append(
+            f'<article class="ip{" act" if is_act else ""}" id="ip-{esc(g["id"])}">'
+            f'<div class="eyebrow">Day {day} &middot; {long_date(d["date"])}'
+            f'{" &middot; " + esc(g.get("type", "")) if is_act else ""}</div>'
+            f'<h3>{esc(h3)}</h3>'
+            f'<p class="ip-meta">{cnt} &middot; Journal {pspan}{sponsor}</p>'
+            f'<ol class="parts">')
+        for i, n in enumerate(ns, 1):
+            r = by_n[n]
+            topic = subject(n) or TYPE_SHORT.get(r["type"], r["type"])
+            chap = chip(n, f'day-{day:02d}.html')
+            parts.append(
+                f'<li><span class="pnum">{i}</span> <a href="#e-{n}">{esc(topic)}</a> '
+                f'<span class="ptype">{esc(TYPE_SHORT.get(r["type"], r["type"]))}</span> {chap}</li>')
+        parts.append('</ol></article>')
+    parts.append('</div>')
+
+    # cross-session themes (cross-links only, no recount)
+    parts.append('<h3 id="themes">Raised in several sessions</h3><ul class="themes">')
+    for t in THEMES:
+        links = " &middot; ".join(
+            f'<a href="#e-{n}" title="{esc(subject(n))}">#{n}</a>' for n in t["n"])
+        parts.append(f'<li><b>{esc(t["title"])}</b>: {links}</li>')
+    parts.append('</ul>')
 
     # TOC + day sections
     parts.append('<div class="grid">\n<nav class="toc" aria-label="Days"><div class="eyebrow">The twelve days</div><ol>')
@@ -390,11 +464,16 @@ recognises Representative Tinio for that interpellation.</p>
             excerpt = r["text"]
             if len(excerpt) > 340:
                 excerpt = excerpt[:340].rsplit(" ", 1)[0] + " …"
+            po = PART_OF.get(r["n"])
+            partinfo = ""
+            if po and po["total"] > 1:
+                partinfo = (f'<span class="partof">Part {po["i"]} of {po["total"]} &middot; '
+                            f'<a href="#ip-{esc(po["g"]["id"])}">{esc(po["g"]["title"])}</a></span> ')
             parts.append(
                 f'<li id="e-{r["n"]}"><b>{r["n"]}. {subject_prefix(r["n"])}{esc(label)}</b> '
                 f'<span class="eyebrow">p. {r["page_start"]}'
                 + (f'&ndash;{r["page_end"]}' if r["page_end"] != r["page_start"] else "") + '</span> '
-                f'{chap}<br>{esc(excerpt)} '
+                f'{partinfo}{chap}<br>{esc(excerpt)} '
                 f'<a href="/plenary/day-{d["day"]:02d}.html#e-{r["n"]}" '
                 f'aria-label="Read entry {r["n"]} in full{", " + esc(subject(r["n"])) if subject(r["n"]) else ""}">'
                 f'full entry: {esc(subject(r["n"])) if subject(r["n"]) else "day " + str(d["day"])}</a></li>')
@@ -465,6 +544,29 @@ def _build_day(d, rows):
     parts = [head(title, f"Rep. Antonio L. Tinio's plenary interventions on the FY 2026 General "
                          f"Appropriations Bill, {long_date(d['date'])} — Journal No. 15, with the "
                          f"session video timecodes and transcript.")]
+    # --- nested TOC by interpellation (whole ← parts) ---
+    toc_items = []
+    i = 0
+    while i < len(rows):
+        r0 = rows[i]
+        po = PART_OF.get(r0["n"])
+        if po and po["kind"] == "ip" and po["i"] == 1 and po["total"] > 1:
+            block = rows[i:i + po["total"]]
+            if all(b["n"] in po["g"]["n"] for b in block):
+                subs_html = "".join(
+                    f'<li><a href="#e-{b["n"]}">{b["n"]}. {esc(subject(b["n"]) or TYPE_SHORT.get(b["type"], b["type"]))}'
+                    f' &middot; p. {b["page_start"]}</a></li>' for b in block)
+                toc_items.append(
+                    f'<li><a href="#e-{block[0]["n"]}"><b>{esc(po["g"]["title"])}</b>'
+                    f' <span class="hstamps">({len(block)})</span></a>'
+                    f'<ol class="sub">{subs_html}</ol></li>')
+                i += len(block)
+                continue
+        toc_items.append(
+            f'<li><a href="#e-{r0["n"]}">{r0["n"]}. {subject_prefix(r0["n"])}'
+            f'{esc(TYPE_SHORT.get(r0["type"], r0["type"]))} &middot; p. {r0["page_start"]}</a></li>')
+        i += 1
+    toc_html = "".join(toc_items)
     parts.append(f"""<div class="wrap">
 <header class="top">
   <div class="eyebrow">20th Congress &middot; House of Representatives &middot; Journal No. 15 &middot; Day {day} of {len(DAYS)}</div>
@@ -482,7 +584,7 @@ def _build_day(d, rows):
   <p class="controls">Click a timestamp to read that moment in the transcript, or &#9654; to watch it on YouTube. The quoted narrative is the Journal&rsquo;s; the transcript is automatic speech recognition.</p>
 <div class="grid">
 <nav class="toc" aria-label="Entries"><div class="eyebrow">Entries</div><ol>
-{''.join(f'<li><a href="#e-{r["n"]}">{r["n"]}. {subject_prefix(r["n"])}{esc(TYPE_SHORT.get(r["type"], r["type"]))} &middot; p. {r["page_start"]}</a></li>' for r in rows)}
+{toc_html}
 <li><a href="#trust">How far to trust this page</a></li>
 </ol></nav>
 <main>
@@ -492,8 +594,23 @@ def _build_day(d, rows):
     for r in rows:
         label = TYPE_SHORT.get(r["type"], r["type"])
         chap = chip(r["n"])
+        po = PART_OF.get(r["n"])
+        pline = ""
+        if po and po["total"] > 1:
+            first = po["g"]["n"][0]
+            links = []
+            if po["i"] > 1:
+                pn = po["g"]["n"][po["i"] - 2]
+                links.append(f'<a href="#e-{pn}">&larr; part {po["i"] - 1}</a>')
+            if po["i"] < po["total"]:
+                nn = po["g"]["n"][po["i"]]
+                links.append(f'<a href="#e-{nn}">part {po["i"] + 1} &rarr;</a>')
+            pline = (f'<p class="meta partline">Part {po["i"]} of {po["total"]} &middot; '
+                     f'<a href="#e-{first}">{esc(po["g"]["title"])}</a>'
+                     + ((" &middot; " + " &middot; ".join(links)) if links else "") + '</p>')
         parts.append(f"""
 <h2 id="e-{r['n']}">{r['n']}. {subject_prefix(r['n'])}{esc(label)} &mdash; Journal p. {r['page_start']}{'&ndash;' + str(r['page_end']) if r['page_end'] != r['page_start'] else ''}</h2>
+{pline}
 <p class="meta">{esc(r['label'])} {('&middot; ' + chap) if chap else ''}</p>
 <blockquote>{esc(r['text'])}</blockquote>
 <p class="meta"><i>{esc(r['citation'])}</i></p>""")

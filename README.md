@@ -18,6 +18,8 @@ column-aware text extraction `source/Journal-01611-20250923.txt`.
 | `data/timecodes.json` | row n → day/part/t of the moment Tinio is recognised (44 of 57) |
 | `data/wizper/*.json` | Whisper (fal Wizper) transcripts of the 39 merged intervention windows (audio in `experiments/wizper-audio/`, not committed) |
 | `data/glossary.json` | glossary: canonical names, agencies, programmes, terms, Members (drives `/plenary/glossary.html`) |
+| `data/subjects.json` | agency/fund label per Journal entry, used for descriptive link text |
+| `data/interpellations.json` | the 57 Journal headings consolidated into **35 interpellations** (whole → parts) + 3 other floor actions; drives the hub "whole and parts" list and the nested day-page TOC |
 | `data/corrections.json` | deterministic, context-anchored ASR correction rules (names after titles; known agency/programme splits) |
 | `data/captions_corrected/`, `data/wizper_corrected/` | corrected copies with `\x01orig\x02corrected\x03` spans; the raw ASR stays in `data/captions` / `data/wizper` |
 | `data/corrections_report.json` | substitutions per rule, per source |

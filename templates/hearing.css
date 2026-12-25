@@ -100,3 +100,18 @@ footer.credit{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);
 .gl-item .note{font-size:13.5px;color:var(--muted);margin:2px 0;padding:0;border:0;background:none}
 .gl-item .aliases{font:12.5px var(--mono);color:var(--muted)}
 .gl-item .srcs{font-size:12px;color:var(--muted)}
+.iplist{display:grid;gap:12px;margin:14px 0 10px}
+.ip{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--surface)}
+.ip h3{margin:2px 0 4px;font-size:16px}
+.ip .ip-meta{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+.ip ol.parts{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+.ip ol.parts li{font-size:14px;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:baseline}
+.ip .pnum{font:600 11px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 4px}
+.ip .ptype{font:11px var(--mono);color:var(--muted)}
+.ip.act{background:transparent}
+.partof{font:12px var(--mono);color:var(--muted)}
+.themes{font-size:14px;margin:6px 0 24px}
+.themes li{margin:2px 0}
+ol.sub{margin:2px 0 6px 14px;padding-left:10px;border-left:1px solid var(--line);font-size:13.5px}
+ol.sub li{margin:2px 0}
+.partline{font-size:13px;color:var(--accent)}

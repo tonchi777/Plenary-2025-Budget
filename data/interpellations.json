@@ -1,0 +1,335 @@
+{
+ "about": "Consolidation of the 57 Journal headings into 35 interpellations (one continuous exchange on one agency or fund) plus 3 other floor actions. Each group -> member entry numbers. Derived from the Journal narrative; the 'n' list is the whole, the members are its parts.",
+ "note": "Counting: 49 interpellation headings (36 Interpellation + 13 Interpellation (continuation)) -> 35 interpellations; plus 1 manifestation (47), 1 turno en contra (49) and the period of amendments on unprogrammed appropriations (52-57, two amendments each with objection and viva voce) = 57 Journal entries.",
+ "interpellations": [
+  {
+   "id": "unprogrammed-general",
+   "title": "Unprogrammed appropriations — general provisions",
+   "sponsor": "Rep. Mikaela Angela Suansing (Chair, Appropriations)",
+   "day": 1,
+   "n": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "ombudsman",
+   "title": "Office of the Ombudsman",
+   "day": 2,
+   "n": [
+    6
+   ]
+  },
+  {
+   "id": "judiciary-fsl",
+   "title": "Judiciary — Filipino Sign Language interpreters",
+   "day": 2,
+   "n": [
+    7
+   ]
+  },
+  {
+   "id": "chr",
+   "title": "Commission on Human Rights",
+   "day": 2,
+   "n": [
+    8
+   ]
+  },
+  {
+   "id": "dhsud",
+   "title": "DHSUD — housing",
+   "day": 2,
+   "n": [
+    9
+   ]
+  },
+  {
+   "id": "comelec",
+   "title": "COMELEC — election honoraria",
+   "day": 2,
+   "n": [
+    10
+   ]
+  },
+  {
+   "id": "deped-barsc",
+   "title": "DepEd — BARSc amendments",
+   "day": 2,
+   "n": [
+    11
+   ]
+  },
+  {
+   "id": "mmda",
+   "title": "MMDA",
+   "day": 3,
+   "n": [
+    12
+   ]
+  },
+  {
+   "id": "dnd-edca",
+   "title": "DND — BARSc additions and EDCA",
+   "day": 3,
+   "n": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "nica",
+   "title": "NICA",
+   "day": 3,
+   "n": [
+    16
+   ]
+  },
+  {
+   "id": "nsc",
+   "title": "NSC — confidential funds",
+   "day": 3,
+   "n": [
+    17
+   ]
+  },
+  {
+   "id": "amlc",
+   "title": "AMLC",
+   "day": 3,
+   "n": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "ceza",
+   "title": "CEZA",
+   "day": 3,
+   "n": [
+    20
+   ]
+  },
+  {
+   "id": "sbma",
+   "title": "SBMA",
+   "day": 3,
+   "n": [
+    21
+   ]
+  },
+  {
+   "id": "ched-uaqte",
+   "title": "CHED — UAQTE / SUCs",
+   "day": 3,
+   "n": [
+    22
+   ]
+  },
+  {
+   "id": "doe-malampaya",
+   "title": "DOE — Malampaya",
+   "day": 4,
+   "n": [
+    23
+   ]
+  },
+  {
+   "id": "dti-cars-pcab",
+   "title": "DTI — CARS and PCAB",
+   "day": 5,
+   "n": [
+    24,
+    25
+   ]
+  },
+  {
+   "id": "nia-tomorrowio",
+   "title": "NIA — Tomorrow.io",
+   "day": 5,
+   "n": [
+    26
+   ]
+  },
+  {
+   "id": "da-tomorrowio",
+   "title": "DA — Tomorrow.io",
+   "day": 5,
+   "n": [
+    27
+   ]
+  },
+  {
+   "id": "doh-zero-balance",
+   "title": "DOH — zero-balance billing",
+   "day": 5,
+   "n": [
+    28
+   ]
+  },
+  {
+   "id": "dpwh-adjustments",
+   "title": "DPWH — internal budget adjustments and special budget requests",
+   "day": 5,
+   "n": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "opapru",
+   "title": "OPAPRU — PAMANA",
+   "day": 6,
+   "n": [
+    31
+   ]
+  },
+  {
+   "id": "ncip",
+   "title": "NCIP",
+   "day": 6,
+   "n": [
+    32
+   ]
+  },
+  {
+   "id": "lwua-primewater",
+   "title": "LWUA / PrimeWater",
+   "day": 6,
+   "n": [
+    33
+   ]
+  },
+  {
+   "id": "dict-nbn",
+   "title": "DICT — data security and NBN",
+   "day": 6,
+   "n": [
+    34
+   ]
+  },
+  {
+   "id": "tesda",
+   "title": "TESDA",
+   "day": 6,
+   "n": [
+    35
+   ]
+  },
+  {
+   "id": "op-cif",
+   "title": "OP — CIF, unprogrammed appropriations and the President's Social Fund",
+   "day": 7,
+   "n": [
+    36,
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "id": "coa-flood-control",
+   "title": "COA — flood control audits",
+   "day": 7,
+   "n": [
+    40
+   ]
+  },
+  {
+   "id": "cfl-languages",
+   "title": "CFL — Philippine languages",
+   "day": 7,
+   "n": [
+    41
+   ]
+  },
+  {
+   "id": "pco-ibc13",
+   "title": "PCO / IBC-13 — advertising, ASEAN and unpaid obligations",
+   "day": 7,
+   "n": [
+    42,
+    43
+   ]
+  },
+  {
+   "id": "dfa-pcvf",
+   "title": "DFA — PCVF",
+   "day": 7,
+   "n": [
+    44
+   ]
+  },
+  {
+   "id": "dotr-bike-share",
+   "title": "DOTr — bike share and safe pathways",
+   "day": 7,
+   "n": [
+    45
+   ]
+  },
+  {
+   "id": "pnp-protests",
+   "title": "PNP — September 21 protests",
+   "day": 8,
+   "n": [
+    46
+   ]
+  },
+  {
+   "id": "unprogrammed-special-provisions",
+   "title": "Unprogrammed appropriations — special provisions",
+   "day": 8,
+   "n": [
+    48
+   ]
+  },
+  {
+   "id": "deped-e-gastpe",
+   "title": "DepEd — E-GASTPE bill",
+   "day": 11,
+   "n": [
+    50,
+    51
+   ]
+  }
+ ],
+ "other_floor_actions": [
+  {
+   "id": "ovp-manifestation",
+   "type": "Manifestation",
+   "title": "OVP budget — manifestation",
+   "day": 8,
+   "n": [
+    47
+   ]
+  },
+  {
+   "id": "dpwh-turno",
+   "type": "Turno en contra speech",
+   "title": "DPWH flood control — bureaucratic capitalism (turno en contra)",
+   "day": 9,
+   "n": [
+    49
+   ]
+  },
+  {
+   "id": "unprogrammed-amendments",
+   "type": "Period of amendments",
+   "title": "Unprogrammed appropriations — period of amendments (two amendments)",
+   "day": 12,
+   "n": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ]
+  }
+ ]
+}
